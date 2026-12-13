@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amagi-chatleak"
+version = "0.1.0"
+description = "Scans local AI-agent histories (Claude Code, Cursor/VS Code, Codex) for API keys, tokens, passwords and connection strings. Secrets are masked in every report; optional in-place redaction with backup."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "AmagiLabs (Amagisolutionsgroup, Inc.)", email = "dev@amagisolutionsgroup.com" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["secrets", "security", "claude-code", "cursor", "codex", "api-keys", "leak-detection", "ai-agents", "chat-history"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/amagilabs/amagi-chatleak"
+Source = "https://github.com/amagilabs/amagi-chatleak"
+Issues = "https://github.com/amagilabs/amagi-chatleak/issues"
+
+[project.scripts]
+amagi-chatleak = "amagi_chatleak.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
