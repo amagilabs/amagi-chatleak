@@ -14,8 +14,6 @@ pipx install amagi-chatleak
 
 Python 3.9 or newer, no dependencies, no network. It only reads the locations you give it or the known history folders below.
 
-Not on PyPI yet. Until the first release, run `pip install .` from a clone.
-
 ## Usage
 
 With no arguments it checks the default history locations for your user. `--list-sources` prints which of them exist on this machine and exits.
