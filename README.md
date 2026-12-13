@@ -4,7 +4,7 @@ Find the API keys, tokens and passwords sitting in your AI coding agent's chat h
 
 ![amagi-chatleak scanning synthetic Claude Code, Codex and Cursor histories, then redacting one file](https://raw.githubusercontent.com/amagilabs/amagi-chatleak/main/assets/demo.gif)
 
-If you ever ran `cat .env`, `printenv` or `aws configure list` inside an agent session, or pasted a connection string to ask for help, that value is now in a plain-text history file. Those files get backed up, synced and attached to bug reports. gitleaks and trufflehog are good scanners, but they don't know where agent histories live or how their JSONL is laid out. amagi-chatleak knows both, so one command checks everything. It is for developers who use agents, and for anyone who has to answer "did our keys end up in a chat log?"
+If you ever ran `cat .env`, `printenv` or `aws configure list` inside an agent session, or pasted a connection string to ask for help, that value is now in a plain-text history file. Those files get backed up, synced and attached to bug reports. gitleaks and trufflehog are good scanners, but they don't know where agent histories live or how their JSONL is laid out. amagi-chatleak knows both, so one command covers all three agents. It is for developers who use agents, and for anyone who has to answer "did our keys end up in a chat log?"
 
 ## Install
 
